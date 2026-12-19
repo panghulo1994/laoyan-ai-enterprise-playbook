@@ -27,11 +27,14 @@
   - 腾讯云开发者社区架构长文：[1人用Antigravity搭全自动短视频产线省3人团队：四步架构与三道人工铁闸实测](https://cloud.tencent.com/developer/article/2814181)
   - B 站横屏实录：[BV16FmfzPEKp](https://www.bilibili.com/video/BV16FmfzPEKp/)
 
-### 2.2 Antigravity（谷歌反重力）双端省额度与防封工程规程
+### 2.2 Antigravity（谷歌反重力）双端省额度、模型混编与防封工程规程
 - **双端分工**：将需求推演、文档撰写与复盘保留在独立对话客户端，将代码修改、命令执行与验证收敛到 Antigravity，避免无关上下文挤占 5 小时配额池。
+- **三档模型按工种混编**：前端页面与交互原型优先采用 Gemini 4 配合内置浏览器实测成型，日常脚本清洗与常规改稿切轻量快档保主额度，上万行老代码重构与强一致事务仍交 Claude 并先立测试基线。
 - **合规额度与指令纪律**：严格走官方白名单渠道，使用 `/plan`、`/grill-me`、`/compact`、`/learn` 等指令减少返工与上下文膨胀。
 - **公开实测文档与实录**：
-  - 腾讯云开发者社区实操指南：[Gemini 桌面客户端打通 Antigravity（谷歌反重力）双端大脑：3 步省一半 5 小时额度实操指南](https://cloud.tencent.com/developer/article/2812656)
+  - 腾讯云开发者社区三档混编实测：[Gemini 4配Antigravity实测：真能平替Claude吗？三档模型按工种混编与省额指南](https://cloud.tencent.com/developer/article/2815375)
+  - B 站三档混编与重构红线实录：[BV18eUzzAEJF](https://www.bilibili.com/video/BV18eUzzAEJF/)
+  - 腾讯云开发者社区双端实操指南：[Gemini 桌面客户端打通 Antigravity（谷歌反重力）双端大脑：3 步省一半 5 小时额度实操指南](https://cloud.tencent.com/developer/article/2812656)
   - B 站斜杠指令红绿灯实录：[BV1TEUKzNEKd](https://www.bilibili.com/video/BV1TEUKzNEKd/)
   - B 站官方白名单防封实录：[BV1n5C9zyEB2](https://www.bilibili.com/video/BV1n5C9zyEB2/)
 
